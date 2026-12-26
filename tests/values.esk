@@ -231,6 +231,15 @@ int main() {
     JsMemory m = rt.memory();
     check("memory figures", m.malloc_size > 0 && m.objects > 0 && m.malloc_count > 0);
 
+    // a string of a context that is gone
+    Result<JsContext, string> other = rt.context();
+    check("a second context", other.ok);
+    Result<JsValue, string> late = other.value.eval("'abc' + Math.random()", "late.js");
+    check("a string of it", late.ok);
+    other.value.release();
+    rt.gc();
+    late.value.free();
+
     ctx.release();
     int64 leaked = rt.release();
     check("no objects leaked", leaked == 0);

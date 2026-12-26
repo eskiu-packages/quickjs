@@ -109,6 +109,7 @@ struct JsContext {
 struct JsValue {
     JSValue raw;
     *JSContext ctx;
+    *JSRuntime rt;   // what frees it: a string may outlive its context
 }
 
 // The arguments of a host function call. Values from at() and strings from str()

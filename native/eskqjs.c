@@ -338,6 +338,12 @@ void eq_free(JSContext *ctx, JSValue *v)
     *v = JS_UNDEFINED;
 }
 
+void eq_free_rt(JSRuntime *rt, JSValue *v)
+{
+    JS_FreeValueRT(rt, *v);
+    *v = JS_UNDEFINED;
+}
+
 void eq_dup(JSContext *ctx, const JSValue *v, JSValue *out) { *out = JS_DupValue(ctx, *v); }
 
 int eq_tag(const JSValue *v) { return JS_VALUE_GET_TAG(*v); }

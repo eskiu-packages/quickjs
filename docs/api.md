@@ -150,6 +150,7 @@ One global scope inside a runtime. Made by JsRuntime.context; freed by release.
 struct JsValue {
     JSValue raw;
     *JSContext ctx;
+    *JSRuntime rt;   // what frees it: a string may outlive its context
 }
 ```
 
@@ -394,7 +395,8 @@ The last exception a Result reported, split into fields.
 void JsContext_release(*JsContext self)
 ```
 
-Frees the context. Values of it still alive keep it until they are freed.
+Frees the context. Its objects, arrays and functions still alive keep it until they are
+freed; a string or a number does not: free it whenever, but read it before.
 
 ### JsContext_undefined
 

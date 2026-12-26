@@ -4,8 +4,8 @@
 
 // Frees the value (a no-op for numbers, booleans, null and undefined).
 void JsValue_free(*JsValue self) {
-    if (self.ctx == null) return;
-    eq_free(self.ctx, &self.raw);
+    if (self.rt == null) return;
+    eq_free_rt(self.rt, &self.raw);
 }
 
 // The context the value belongs to (a handle: releasing it releases that context).

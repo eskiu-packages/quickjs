@@ -95,6 +95,7 @@ extern *JSRuntime eq_context_runtime(*JSContext ctx);
 extern *void eq_context_host(*JSContext ctx);
 
 extern void eq_free(*JSContext ctx, *JSValue v);
+extern void eq_free_rt(*JSRuntime rt, *JSValue v);
 extern void eq_dup(*JSContext ctx, *JSValue v, *JSValue out);
 extern int eq_tag(*JSValue v);
 extern int eq_kind(*JSContext ctx, *JSValue v);

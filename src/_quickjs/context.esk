@@ -6,6 +6,7 @@ JsValue _js_value(*JSContext c, JSValue raw) {
     let v: JsValue;
     v.raw = raw;
     v.ctx = c;
+    v.rt = c != null ? eq_context_runtime(c) : null;
     return v;
 }
 
@@ -14,7 +15,8 @@ Result<JsValue, string> _js_result(*JSContext c, int rc, JSValue raw) {
     return Ok<JsValue, string>(_js_value(c, raw));
 }
 
-// Frees the context. Values of it still alive keep it until they are freed.
+// Frees the context. Its objects, arrays and functions still alive keep it until they are
+// freed; a string or a number does not: free it whenever, but read it before.
 void JsContext_release(*JsContext self) {
     if (self.handle == null) return;
     eq_context_free(self.handle);
