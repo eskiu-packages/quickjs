@@ -1,6 +1,6 @@
 [package]
 name = "quickjs"
-version = "0.1.1"
+version = "0.1.2"
 main = "examples/run.esk"
 
 [deps]
@@ -9,14 +9,14 @@ main = "examples/run.esk"
 # into one static library per platform by tools/build_native.sh and published as release
 # assets of this repository. eskiuc fetches the archive of the platform it builds for.
 [native.eskqjs]
-macos-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-macos-arm64.tar.gz", sha256 = "c5804adda3925138fab989de3c242f61de4b95b276535e8e9d1654be2bf3fd6a" }
-macos-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-macos-x86_64.tar.gz", sha256 = "cefa51b224a90f9188980e4ebd2b5df52be656a3f627979c4cbf11e0e391b7ca" }
-linux-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-linux-x86_64.tar.gz", sha256 = "df4bbd3d9e4e973a3f9b43715bc61aeac27d9b3090c3a8d9c29b5a9def868543" }
-linux-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-linux-arm64.tar.gz", sha256 = "1b43447583129a3146364ad13b16a87b07322f57711b8048ab8b02caa1a3db46" }
-windows-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-windows-x86_64.tar.gz", sha256 = "29d80b8af780db7bddc6b32aca48d98091b716940bfc35326f3d0958d7dd22f6" }
-windows-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-windows-arm64.tar.gz", sha256 = "4f275347cdd60f26a7d5ed0a92e121f3f36459143373cca2c1f9ab4e8a287be5" }
-ios-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-ios-arm64.tar.gz", sha256 = "869f3b59058933e9e892158d6706686083a00d9fe0c8068ca7268cc5c89092b5" }
-ios-arm64-simulator = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-ios-arm64-simulator.tar.gz", sha256 = "cabf06d23be5774863c29d11e8d7954695fb55d5eea08dcefa936b321831a045" }
-ios-x86_64-simulator = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-ios-x86_64-simulator.tar.gz", sha256 = "674920079704cfa9e78e67950eaf4c3320f96ac357932834855862c12f7a297e" }
-android-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-android-arm64.tar.gz", sha256 = "ce0382507d6ddf896229abfc709f5edfe5eb79f22fcf92300b147d15c9c22c83" }
-android-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.0/eskqjs-0.1.0-android-x86_64.tar.gz", sha256 = "2c2e28e2dcdb0f1e4f00ec2f9868b9c95973a618a904b937e5d33d53806887cf" }
+macos-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-macos-arm64.tar.gz", sha256 = "0b15ab68cb6e819aa7cdbb0bc9dd2b801c39a3b81fae0523d73e2b3362467ada" }
+macos-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-macos-x86_64.tar.gz", sha256 = "404b3f7c312f3a59c38fef5b5f39459319e4d8ae355ec612fe27dad5cd4f1fd5" }
+linux-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-linux-x86_64.tar.gz", sha256 = "5a322bf70b3bce8405343610d227b3c355554536ef5c96f736cf77c766d0ea8f" }
+linux-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-linux-arm64.tar.gz", sha256 = "e8b5db15687eaf7e0b2c2fa6422fc9650249adf057815c858999185b33110f51" }
+windows-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-windows-x86_64.tar.gz", sha256 = "1e5f7a437bab8402caf8e4489f8a550f2227bfa3565b24e9fda4618f114d328e" }
+windows-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-windows-arm64.tar.gz", sha256 = "f9050733734f1442802d17126e4254ad13572470f7307893c78b140c26ced87d" }
+ios-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-ios-arm64.tar.gz", sha256 = "8820c2ce150f2820adc54416de2f3ecc7ec821b2933a6bd93e8684f761926d8c" }
+ios-arm64-simulator = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-ios-arm64-simulator.tar.gz", sha256 = "e03ad2c12696b9ee1c06ec49b766f073fe2a76eb1f8376151e9111ff30dd413c" }
+ios-x86_64-simulator = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-ios-x86_64-simulator.tar.gz", sha256 = "f01084030fc980fcc3cc60e3d19cebf4b6c608aa05848a56b3af10f7a26c42ae" }
+android-arm64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-android-arm64.tar.gz", sha256 = "63b0e616586c022d34affd81a575fdb50561c90fc0e3c15b7be86327b2e63f32" }
+android-x86_64 = { url = "https://github.com/eskiu-packages/quickjs/releases/download/v0.1.2/eskqjs-0.1.2-android-x86_64.tar.gz", sha256 = "f5dbc5c51045ca25ccab88d90ba43482960c99812ce34e14c915184f1142dfd9" }
